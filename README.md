@@ -60,7 +60,7 @@ Frontend is a single-page React app using `useState`/`useEffect` for state and d
 1. In the frontend folder, run `npm install` (first time only)
 2. Run `npm run dev`
 3. App available at `http://localhost:5173`
-4. Frontend Github is available through this link: [https://github.com/alfarouq18/personal-finance-tracker-frontend](url)
+4. Frontend Github is available through this link: [https://github.com/alfarouq18/personal-finance-tracker-frontend]([url](https://github.com/alfarouq18/personal-finance-tracker-frontend))
 
 Both must be running simultaneously for the app to function.
 
